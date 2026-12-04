@@ -18,7 +18,7 @@ empiricaldist
    6.7% of reviewed orders but account for about 37% of all 1-star reviews.
 
 2. **Customers in the North wait 11 days longer than in the South-East**
-   (median 20 vs 9 days; 95% bootstrap CI for the gap: 11–12 days). For the
+   (median 20 vs 9 days; 95% bootstrap CI for the gap: 10–12 days). For the
    slowest 10% of orders the gap grows to 16 days (36 vs 20 days).
 
 3. **The estimated delivery date is padded but badly targeted.** Orders arrive
@@ -26,7 +26,7 @@ empiricaldist
    p < 0.0001; d = −1.16), yet 6.85% are still late. The North-East has the
    highest late rate, 12.8% (95% CI: 12.1–13.5%), about twice the South-East's
    6.2%, while the slower North has 8.6%: the North receives a 17-day buffer,
-   but the North-East gets the same 13 days as the South-East despite much more
+   but the North-East gets about the same buffer as the South-East (13 vs 12 days) despite much more
    variable deliveries.
 
 4. **Delivery time is lognormal, not normal.** The median order arrives in
@@ -50,7 +50,7 @@ empiricaldist
 | # | Question | Answer (short) | Notebook |
 |---|---|---|---|
 | Q1 | How are delivery times distributed? | Lognormal, not normal: median 10 days, 70.9% within two weeks, 4.5% take more than a month | `03_distributions_bootstrap` |
-| Q2 | How large is the delivery gap between regions? | North waits 11 days longer than South-East at the median (95% CI 11–12 days); North-East 8 days (CI 8–9) | `03_distributions_bootstrap`, `04_hypothesis_tests` |
+| Q2 | How large is the delivery gap between regions? | North waits 11 days longer than South-East at the median (95% CI 10–12 days); North-East 8 days (CI 8–9) | `03_distributions_bootstrap`, `04_hypothesis_tests` |
 | Q3 | Do late orders receive lower review scores? | Yes: 2.02 points lower (95% CI 1.98–2.06, p < 0.0001, d = 1.71) | `02_eda`, `04_hypothesis_tests` |
 | Q4 | Is the estimated delivery date well calibrated? | No: orders arrive 11.8 days early on average (p < 0.0001), yet 6.85% are late, and the North-East's late rate (12.8%) is twice the South-East's | `02_eda`, `03_distributions_bootstrap`, `04_hypothesis_tests` |
 | Q5 | Which factors predict delay? | *Planned* | `05_regression` |
