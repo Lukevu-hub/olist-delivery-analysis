@@ -219,4 +219,6 @@ pip install -r requirements.txt
 
 ## License
 
-Code: MIT. Data: Olist, via Kaggle, CC BY-NC-SA 4.0 (not redistributed here).
+Code: 
+![License: MIT](https://img.shields.io/badge/License-MIT-green)
+![Data: Olist](https://img.shields.io/badge/Data-Olist%20(Kaggle)-blue)
